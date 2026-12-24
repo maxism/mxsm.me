@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { PlateHead } from "@/components/ui/PlateHead";
 import type { Dictionary } from "@/i18n/types";
 
@@ -49,19 +50,18 @@ export function PlateCurrently({ dict }: PlateCurrentlyProps) {
                 )}
               </p>
               {role.press && (
-                <div className="role-press">
-                  <h4>{role.press.heading}</h4>
-                  <ul>
-                    {role.press.items.map((item) => (
-                      <li key={item.href}>
-                        <time>{item.date}</time>
-                        <a href={item.href} rel="noopener noreferrer">
-                          {item.label}
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+                <p className="role-prose">
+                  {role.press.lead}{" "}
+                  {role.press.items.map((item, i, all) => (
+                    <Fragment key={item.href}>
+                      {i > 0 && (i === all.length - 1 ? ` ${p.and} ` : ", ")}
+                      <a href={item.href} rel="noopener noreferrer">
+                        {item.label}
+                      </a>
+                    </Fragment>
+                  ))}
+                  .
+                </p>
               )}
             </div>
             {role.facts && (

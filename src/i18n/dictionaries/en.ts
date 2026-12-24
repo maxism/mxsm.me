@@ -4,8 +4,8 @@ export const en: Dictionary = {
   meta: {
     title: "Max Ulianov — CTPO, MWS AI Agents Platform",
     description:
-      "Max Ulianov runs product and engineering for the MWS AI Agents Platform. Before that: a bank that closed before it opened, software for booking satellite launches, and IoT.",
-    ogDescription: "Product and engineering for the MWS AI Agents Platform.",
+      "Max Ulianov, CTPO at MWS AI: a platform for AI agents. Before that, a bank in Tashkent and satellite launches. Also rugs.",
+    ogDescription: "AI agents, before that a bank and satellites. Also rugs.",
     ogLocale: "en_US",
   },
   masthead: {
@@ -30,13 +30,14 @@ export const en: Dictionary = {
   },
   plates: {
     identity: {
-      bio: "CTPO at MWS AI. I work on a platform for AI agents. Based in Moscow.",
-      bioEm: "Before that: software for booking satellite launches, sensors for cargo, and a bank that closed before it opened.",
+      bio: "I'm in IT. CTPO at MWS AI, working on AI agents. I live in Moscow.",
+      bioEm: "I think about more than code, teams and processes. There's also a podcast, rugs, and a mask with my inner demons.",
       aboutLink: "about ↗",
     },
     currently: {
       heading: "/ now",
       headingGlitch: "// now",
+      and: "and",
       roles: [
         {
           n: "01",
@@ -47,37 +48,20 @@ export const en: Dictionary = {
             { key: "in charge of", value: "AI Agents Platform" },
             { key: "group", value: "MTS Web Services" },
           ],
-          prose: "A platform for building AI agents and running them on the company's own servers. I am responsible for product and engineering. Details under NDA.",
+          prose: "An agent is when you write \"find my family theatre tickets for the weekend\", and it finds them and books them for you. We make a platform where companies build their own agents and run them on their own servers. Most of it is under NDA.",
           press: {
-            heading: "in the news",
+            lead: "This year we shipped",
             items: [
-              {
-                date: "dec 2026",
-                label: "First in three categories of the Gromov Circles comparison, one shared with VK",
-                href: "https://mts.ai/product/ai-agents-platform/",
-              },
-              {
-                date: "nov 2026",
-                label: "The contact centre product goes on sale to outside customers",
-                href: "https://corp.cnews.ru/news/line/2026-11-09_mws_ai_vyvela_na_vneshnij_rynok",
-              },
-              {
-                date: "oct 2026",
-                label: "Version 4.0: session logs, search in scans",
-                href: "https://bytemag.ru/novye-vozmozhnosti-platformy-ii-agentov-mws-ai-50941/",
-              },
-              {
-                date: "may 2026",
-                label: "AI Force: drafts an agent from a text description",
-                href: "https://habr.com/ru/companies/mts_ai/articles/1038988/",
-              },
+              { label: "AI Force", href: "https://habr.com/ru/companies/mts_ai/articles/1038988/" },
+              { label: "version 4.0", href: "https://bytemag.ru/novye-vozmozhnosti-platformy-ii-agentov-mws-ai-50941/" },
+              { label: "a contact centre product", href: "https://corp.cnews.ru/news/line/2026-11-09_mws_ai_vyvela_na_vneshnij_rynok" },
             ],
           },
         },
         {
           n: "02",
           name: "Untitled Team",
-          prose: "The people behind Untitled Bank. Quiet for now.",
+          prose: "When we were building the bank, people wrote in our chats: \"guys, we'd follow you anywhere\". I want to turn these people into a community where they share what they know and find work and fun projects.",
           facts: [
             { key: "since", value: "2025" },
             { key: "role", value: "co-founder" },
@@ -88,19 +72,19 @@ export const en: Dictionary = {
     archive: {
       heading: "/ before",
       headingGlitch: "// before",
-      teaser: "Since 2010: six places, four countries. A bank, space, IoT, a client studio, government.",
+      teaser: "Since 2010, six places, four countries.",
       aboutLink: "more on about ↗",
       items: [
         {
           years: "2023 — 25",
           name: "Untitled Bank",
-          line: "Co-CEO and CTO. Our own core banking, plus EMV, 3DS and HSM. The licence it was built on was revoked before launch. Uzbekistan.",
+          line: "Co-CEO and CTO. We started with an idea and no team. Hired more than 100 people, built our own core banking, EMV, 3DS and HSM. The licence we were building on was revoked before launch. Uzbekistan.",
         },
         {
           years: "2021 — 23",
           name: "Precious Payload",
           href: "https://www.linkedin.com/company/preciouspayload",
-          line: "Co-founder and CTO. SaaS for satellite missions. UAE.",
+          line: "Co-founder and CTO. I helped from the very start and joined officially after the first investment. Software for booking satellite launches. UAE.",
         },
         {
           years: "2020 — 21",
@@ -157,7 +141,7 @@ export const en: Dictionary = {
         { key: "session", value: "different each visit" },
       ],
       cta: "open signal ↗",
-      ctaHint: "Fullscreen, with sound. It starts on a click or a mouse move.",
+      ctaHint: "An experiment somewhere between sound and graphics. Fullscreen, with sound.",
       exitLabel: "← mxsm",
     },
     mask: {
@@ -167,7 +151,7 @@ export const en: Dictionary = {
       ],
       heading: "/ mask",
       headingGlitch: "// mask",
-      ctaHint: "Drag to rotate, click to flip: pin art on one side, glass on the other.",
+      ctaHint: "An experiment about inner demons. Drag the mask around, click to flip it.",
       exitLabel: "← mxsm",
     },
     rug: {
@@ -177,12 +161,12 @@ export const en: Dictionary = {
       ],
       heading: "/ rug",
       headingGlitch: "// rug",
-      ctaHint: "A new rug is woven every few seconds: one of six schools, its own seed. Click to open the one on screen, reweave it and print it.",
+      ctaHint: "Just an awesome idea that popped into my head. I want everyone to have their own rug. Click to open the one on screen, reweave it and print it.",
     },
     contact: {
       heading: "/ write",
       headingGlitch: "// write",
-      hint: "Write to me about a CTO role, an architecture review, or engineering costs. I read every email myself.",
+      hint: "Write to me: a CTO role (remote or hybrid, no relocation), architecture, engineering costs. I read everything and reply myself.",
       localTime: "{time} in Moscow now",
     },
   },

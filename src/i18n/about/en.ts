@@ -7,8 +7,8 @@ export const aboutEn: AboutContent = {
   meta: {
     title: "Max Ulianov — about · CTPO, MWS AI Agents Platform",
     description:
-      "Max Ulianov runs product and engineering for the MWS AI Agents Platform. Moscow. What he does now, where he worked, and how to reach him.",
-    ogDescription: "Who I am, what I do, and where I worked.",
+      "Max Ulianov, CTPO at MWS AI. What he does now, where he worked, and how to reach him.",
+    ogDescription: "Who I am, what I do, where I worked. No LinkedIn-speak.",
   },
   plate: {
     rows: [
@@ -25,7 +25,7 @@ export const aboutEn: AboutContent = {
       heading: "/ who",
       paragraphs: [
         "Max Ulianov, @maxism.",
-        "I'm an engineer. Software, product, and teams since 2010.",
+        "I'm in IT: engineer and mathematician. In software since 2010.",
         [
           { href: "mailto:m@mxsm.me", label: "m@mxsm.me" },
           " is the best address.",
@@ -37,15 +37,15 @@ export const aboutEn: AboutContent = {
       id: "now",
       heading: "/ now",
       paragraphs: [
-        "At MWS AI (formerly MTS AI, part of the MTS group) since December 2025. I came to run an AI search product. We took it to a prototype, did not find product-market fit, and closed it. Now I'm CTPO of the MWS AI Agents Platform: technology and product. Details are under NDA.",
-        "Co-founder of Untitled Team since 2025, with Mike Zharchev and Artem Kharchenko. These are the people from Untitled Bank.",
+        "At MWS AI (formerly MTS AI, part of the MTS group) since December 2025. I came to make an AI search product. We built a prototype, didn't find product-market fit and closed it. Now I'm CTPO of a platform for AI agents. Most of it is under NDA.",
+        "Co-founder of Untitled Team since 2025, with Mike Zharchev and Artem Kharchenko. These are the people from Untitled Bank. We didn't take everyone, and everyone we took left a mark. I want to build a professional community out of them.",
         [
           "Shitbustards podcast, since March 2024: uncivilised and conversational, about life, tech, music and everything else. Co-host Mike Zharchev. ",
           { href: SHITBUSTARDS_ORIGIN, label: "shitbustards.ru" },
           ".",
         ],
-        "mxsm/signal is a browser experiment: sound and text in WebGL. It opens from the home page.",
-        "mxsm/mask is a mask in the browser. Pin art on one side, glass on the other.",
+        "mxsm/signal is an experiment somewhere between sound and graphics. It opens from the home page.",
+        "mxsm/mask is an experiment about inner demons. Pin art on one side, glass on the other.",
         [
           { href: "/en/rug", label: "mxsm/rug" },
           " weaves a rug from a word you type. You can print it.",
@@ -57,9 +57,6 @@ export const aboutEn: AboutContent = {
       heading: "/ work",
       paragraphs: [
         "Most of the time I hire people, keep the team together, and follow work through to production.",
-        "People: career levels, reviews, conversations with leads, who covers for whom.",
-        "Process: pace of work, budgets, incidents, DORA metrics.",
-        "Systems: distributed systems, data, mobile, cloud.",
         "Stack depends on the job: Go, Java, Kotlin, Python, TypeScript, React, Vue, Docker, Kubernetes, Postgres, Redis, Kafka.",
       ],
     },
@@ -91,7 +88,7 @@ export const aboutEn: AboutContent = {
           { href: "mailto:m@mxsm.me", label: "m@mxsm.me" },
           ".",
         ],
-        "Worth writing about: a CTO role, mentoring, an architecture review, or engineering costs. I reply myself.",
+        "A CTO role, mentoring, architecture, engineering costs. I read everything and reply myself.",
         [
           { href: github.href, label: "github" },
           " · ",

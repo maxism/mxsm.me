@@ -75,8 +75,10 @@ function formatHomeText(dict: Dictionary, locale: Locale): string {
     if (role.facts?.length) {
       lines.push(`  ${role.facts.map((f) => `${f.key}: ${f.value}`).join(" · ")}`);
     }
-    for (const item of role.press?.items ?? []) {
-      lines.push(`  ${item.date}: ${item.label} (${item.href})`);
+    if (role.press) {
+      lines.push(
+        `  ${role.press.lead}: ${role.press.items.map((i) => `${i.label} (${i.href})`).join(", ")}`,
+      );
     }
     if (role.link) {
       lines.push(`  ${role.link.label}: ${role.link.href}`);
