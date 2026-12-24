@@ -102,7 +102,8 @@ export async function getPodcastHomeData(
       meta: buildMeta(stats, locale, dict),
       ticker: buildTicker(dict.plates.podcast.tickerBrand, stats.maxSeason, locale),
       foot: interpolate(dict.plates.podcast.footTemplate, { since }),
-      quote: latest ? excerptQuote(latest.description) : null,
+      // pulled from the feed as is, in Russian: no use to an English reader
+      quote: locale === "ru" && latest ? excerptQuote(latest.description) : null,
     };
   } catch {
     const p = dict.plates.podcast;

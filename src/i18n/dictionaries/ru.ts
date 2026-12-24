@@ -2,10 +2,10 @@ import type { Dictionary } from "@/i18n/types";
 
 export const ru: Dictionary = {
   meta: {
-    title: "Макс Ульянов — CTO в MWS AI",
+    title: "Макс Ульянов — CTPO, MWS AI Agents Platform",
     description:
-      "Макс Ульянов — CTO в MWS AI (бывшая MTS AI) и CTPO её платформы для ИИ-агентов, Москва. Раньше: необанк, платежи в OnlyFans, SaaS для спутников. Ведёт подкаст «Шитбастардс».",
-    ogDescription: "CTO в MWS AI и CTPO её платформы для ИИ-агентов. Москва.",
+      "Макс Ульянов отвечает за продукт и разработку MWS AI Agents Platform. Раньше: банк, который закрылся до открытия, софт для запуска спутников и IoT. Ведёт подкаст «Шитбастардс».",
+    ogDescription: "Продукт и разработка MWS AI Agents Platform.",
     ogLocale: "ru_RU",
   },
   masthead: {
@@ -30,8 +30,8 @@ export const ru: Dictionary = {
   },
   plates: {
     identity: {
-      bio: "CTO в MWS AI и CTPO её платформы для ИИ-агентов. Живу в Москве.",
-      bioEm: "Раньше: платежи в OnlyFans, SaaS для спутников и банк на 150 человек, который закрылся до открытия.",
+      bio: "CTPO MWS AI Agents Platform: отвечаю и за продукт, и за разработку. Живу в Москве.",
+      bioEm: "Раньше: софт для запуска спутников, датчики для грузов и банк, который закрылся до открытия.",
       aboutLink: "about ↗",
     },
     currently: {
@@ -44,20 +44,43 @@ export const ru: Dictionary = {
           href: "https://mts.ai/",
           facts: [
             { key: "с", value: "декабря 2025" },
-            { key: "отвечаю за", value: "Искру и AI Agents Platform" },
+            { key: "отвечаю за", value: "AI Agents Platform" },
             { key: "группа", value: "МТС Веб Сервисы" },
           ],
-          prose: "Бывшая MTS AI: модели Cotype, речевые сервисы, платформа агентов. Сейчас отвечаю за Искру и MWS AI Agents Platform — и за технологии, и за продукт. Детали под NDA.",
+          prose: "Платформа для компаний, которые запускают ИИ-агентов в своём контуре. Продукт здесь и есть технология, поэтому решаю и за то, и за другое. Детали под NDA.",
+          press: {
+            heading: "в новостях",
+            items: [
+              {
+                date: "дек 2026",
+                label: "Высший балл в трёх категориях «Кругов Громова», в одной на двоих",
+                href: "https://mts.ai/product/ai-agents-platform/",
+              },
+              {
+                date: "ноя 2026",
+                label: "Решение для контакт-центров вышло на внешний рынок",
+                href: "https://corp.cnews.ru/news/line/2026-11-09_mws_ai_vyvela_na_vneshnij_rynok",
+              },
+              {
+                date: "окт 2026",
+                label: "Версия 4.0: логи сессий, поиск по сканам",
+                href: "https://bytemag.ru/novye-vozmozhnosti-platformy-ii-agentov-mws-ai-50941/",
+              },
+              {
+                date: "май 2026",
+                label: "ИИ-команда: агенты, которые собирают агентов",
+                href: "https://habr.com/ru/companies/mts_ai/articles/1038988/",
+              },
+            ],
+          },
         },
         {
           n: "02",
           name: "Untitled Team",
-          prose: "Банк закрылся, а команда осталась вместе и растёт к следующему большому проекту.",
-          link: { href: "https://untitlednow.com/", label: "untitlednow.com ↗" },
+          prose: "Люди из Untitled Bank. Пока тихо.",
           facts: [
             { key: "с", value: "2025" },
             { key: "роль", value: "сооснователь" },
-            { key: "люди", value: "команда Untitled Bank" },
           ],
         },
       ],
@@ -65,19 +88,13 @@ export const ru: Dictionary = {
     archive: {
       heading: "/ было",
       headingGlitch: "// было",
-      teaser: "Пятнадцать лет, семь мест, пять стран: банки, adult, космос, IoT, госсектор.",
+      teaser: "С 2010 года: шесть мест, четыре страны. Банк, космос, IoT, студия, госсектор.",
       aboutLink: "подробнее на about ↗",
       items: [
         {
           years: "2023 — 25",
           name: "Untitled Bank",
-          href: "https://untitlednow.com/",
-          line: "Co-CEO и CTO. Команда выросла до 150 человек. Свой core banking, а ещё EMV, 3DS и HSM. Лицензию отозвали до запуска. Узбекистан.",
-        },
-        {
-          years: "2022 — 23",
-          name: "OnlyFans",
-          line: "Head of Engineering. Платежи и инструменты для авторов. Великобритания.",
+          line: "Co-CEO и CTO. Свой core banking, а ещё EMV, 3DS и HSM. Лицензию, под которую его строили, отозвали до запуска. Узбекистан.",
         },
         {
           years: "2021 — 23",
@@ -165,7 +182,7 @@ export const ru: Dictionary = {
     contact: {
       heading: "/ написать",
       headingGlitch: "// написать",
-      hint: "Пишите про менторство, разбор архитектуры или аудит расходов на разработку. Письма читаю сам, так что ответ иногда идёт больше недели.",
+      hint: "Пишите про роль CTO, разбор архитектуры или расходы на разработку. Письма читаю сам.",
       localTime: "в Москве сейчас {time}",
     },
   },

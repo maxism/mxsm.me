@@ -2,10 +2,10 @@ import type { Dictionary } from "@/i18n/types";
 
 export const en: Dictionary = {
   meta: {
-    title: "Max Ulianov — CTO at MWS AI",
+    title: "Max Ulianov — CTPO, MWS AI Agents Platform",
     description:
-      "Max Ulianov is CTO at MWS AI (formerly MTS AI) and CTPO of its AI Agents Platform, based in Moscow. Before that: a neobank, payments at OnlyFans, satellite SaaS. Co-hosts the Shitbustards podcast.",
-    ogDescription: "CTO at MWS AI and CTPO of its AI Agents Platform. Moscow.",
+      "Max Ulianov runs product and engineering for the MWS AI Agents Platform. Before that: a bank that closed before it opened, software for booking satellite launches, and IoT.",
+    ogDescription: "Product and engineering for the MWS AI Agents Platform.",
     ogLocale: "en_US",
   },
   masthead: {
@@ -30,8 +30,8 @@ export const en: Dictionary = {
   },
   plates: {
     identity: {
-      bio: "CTO at MWS AI and CTPO of its AI Agents Platform. Based in Moscow.",
-      bioEm: "Before that: payments at OnlyFans, satellite SaaS, and a 150-person bank that closed before it opened.",
+      bio: "CTPO of the MWS AI Agents Platform: I run both product and engineering. Based in Moscow.",
+      bioEm: "Before that: software for booking satellite launches, sensors for cargo, and a bank that closed before it opened.",
       aboutLink: "about ↗",
     },
     currently: {
@@ -44,20 +44,43 @@ export const en: Dictionary = {
           href: "https://mts.ai/",
           facts: [
             { key: "since", value: "December 2025" },
-            { key: "in charge of", value: "Iskra and AI Agents Platform" },
+            { key: "in charge of", value: "AI Agents Platform" },
             { key: "group", value: "MTS Web Services" },
           ],
-          prose: "Formerly MTS AI: Cotype models, speech services, an agents platform. These days I look after Iskra and the MWS AI Agents Platform, both technology and product. Details under NDA.",
+          prose: "A platform for companies that run AI agents inside their own infrastructure. The product is the technology here, so I make the decisions on both. Details under NDA.",
+          press: {
+            heading: "in the news",
+            items: [
+              {
+                date: "dec 2026",
+                label: "Top score in three categories of the Gromov Circles study, one of them shared",
+                href: "https://mts.ai/product/ai-agents-platform/",
+              },
+              {
+                date: "nov 2026",
+                label: "The contact centre product opens to outside customers",
+                href: "https://corp.cnews.ru/news/line/2026-11-09_mws_ai_vyvela_na_vneshnij_rynok",
+              },
+              {
+                date: "oct 2026",
+                label: "Version 4.0: session logs, search in scans",
+                href: "https://bytemag.ru/novye-vozmozhnosti-platformy-ii-agentov-mws-ai-50941/",
+              },
+              {
+                date: "may 2026",
+                label: "AI Force: agents that build agents",
+                href: "https://habr.com/ru/companies/mts_ai/articles/1038988/",
+              },
+            ],
+          },
         },
         {
           n: "02",
           name: "Untitled Team",
-          prose: "The bank closed; the team stayed together and is growing toward the next big project.",
-          link: { href: "https://untitlednow.com/", label: "untitlednow.com ↗" },
+          prose: "The people behind Untitled Bank. Quiet for now.",
           facts: [
             { key: "since", value: "2025" },
             { key: "role", value: "co-founder" },
-            { key: "people", value: "the Untitled Bank team" },
           ],
         },
       ],
@@ -65,19 +88,13 @@ export const en: Dictionary = {
     archive: {
       heading: "/ before",
       headingGlitch: "// before",
-      teaser: "Fifteen years, seven places, five countries: banking, adult, space, IoT, government.",
+      teaser: "Since 2010: six places, four countries. A bank, space, IoT, a client studio, government.",
       aboutLink: "more on about ↗",
       items: [
         {
           years: "2023 — 25",
           name: "Untitled Bank",
-          href: "https://untitlednow.com/",
-          line: "Co-CEO and CTO. The team grew to 150. Our own core banking, plus EMV, 3DS and HSM. The licence was pulled before launch. Uzbekistan.",
-        },
-        {
-          years: "2022 — 23",
-          name: "OnlyFans",
-          line: "Head of Engineering. Payments and creator tools. United Kingdom.",
+          line: "Co-CEO and CTO. Our own core banking, plus EMV, 3DS and HSM. The licence it was built on was revoked before launch. Uzbekistan.",
         },
         {
           years: "2021 — 23",
@@ -165,13 +182,13 @@ export const en: Dictionary = {
     contact: {
       heading: "/ write",
       headingGlitch: "// write",
-      hint: "Write to me about mentoring, an architecture review, or an audit of engineering costs. I read every email myself, so a reply can take over a week.",
+      hint: "Write to me about a CTO role, an architecture review, or what your engineering costs. I read every email myself.",
       localTime: "{time} in Moscow now",
     },
   },
   rugPage: {
     title: "mxsm / rug",
-    description: "A Soviet rug generator: ASCII on screen, SVG for printing on A4 or A3.",
+    description: "A rug generator: six weaving schools, any word as a seed. The same word always weaves the same rug.",
     exitLabel: "← mxsm",
     schools: {
       medallion: {

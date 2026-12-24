@@ -5,15 +5,15 @@ const [github, linkedin, telegram] = contacts;
 
 export const aboutRu: AboutContent = {
   meta: {
-    title: "Макс Ульянов — about · CTO MWS AI",
+    title: "Макс Ульянов — about · CTPO, MWS AI Agents Platform",
     description:
-      "Макс Ульянов, CTO в MWS AI и CTPO её платформы для ИИ-агентов. Москва. Чем занят сейчас, где работал раньше, как связаться.",
+      "Макс Ульянов отвечает за продукт и разработку MWS AI Agents Platform. Москва. Чем занят сейчас, где работал раньше, как связаться.",
     ogDescription: "Кто я, чем занят и где работал.",
   },
   plate: {
     rows: [
       { key: "DOC", value: "ABOUT · MAX ULIANOV" },
-      { key: "ISSUED", value: "may 2026" },
+      { key: "ISSUED", value: "dec 2026" },
     ],
     heading: "/\u2009about",
     headingGlitch: "// about",
@@ -25,7 +25,7 @@ export const aboutRu: AboutContent = {
       heading: "/ кто",
       paragraphs: [
         "Макс Ульянов, @maxism.",
-        "Инженер. Пятнадцать лет занимаюсь разработкой, продуктом и командами.",
+        "Инженер. С 2010 года занимаюсь разработкой, продуктом и командами.",
         [
           { href: "mailto:m@mxsm.me", label: "m@mxsm.me" },
           " — сюда лучше всего писать.",
@@ -37,8 +37,8 @@ export const aboutRu: AboutContent = {
       id: "now",
       heading: "/ сейчас",
       paragraphs: [
-        "В MWS AI (бывшая MTS AI, группа МТС) с декабря 2025. Сейчас отвечаю за Искру и MWS AI Agents Platform: технологии и продукт. Подробности под NDA.",
-        "Сооснователь Untitled Team с 2025, вместе с Майком Жарчевым и Артёмом Харченко. Это команда из Untitled Bank: после закрытия банка мы остались вместе.",
+        "В MWS AI (бывшая MTS AI, группа МТС) с декабря 2025. Пришёл делать ИИ-поиск. Довели до прототипа, не нашли product-market fit и закрыли. Сейчас я CTPO MWS AI Agents Platform: технологии и продукт. Подробности под NDA.",
+        "Сооснователь Untitled Team с 2025, вместе с Майком Жарчевым и Артёмом Харченко. Она выросла из Untitled Bank.",
         [
           "Подкаст «Шитбастардс» с марта 2024: некультурно-разговорный, про жизнь, технологии, музыку и всё подряд. Соведущий — Майк Жарчев. ",
           { href: SHITBUSTARDS_ORIGIN, label: "shitbustards.ru" },
@@ -46,6 +46,10 @@ export const aboutRu: AboutContent = {
         ],
         "mxsm/signal — эксперимент в браузере: звук и текст на WebGL. Открывается с главной.",
         "mxsm/mask — маска в браузере. С одной стороны пин-арт, с другой стекло.",
+        [
+          { href: "/rug", label: "mxsm/rug" },
+          " ткёт ковёр из любого слова. Одно и то же слово всегда даёт один и тот же ковёр.",
+        ],
       ],
     },
     {
@@ -63,8 +67,8 @@ export const aboutRu: AboutContent = {
       id: "path",
       heading: "/ откуда",
       paragraphs: [
-        "Работал в России, Германии, ОАЭ, Великобритании и Узбекистане. Сейчас снова в России.",
-        "Отрасли: банки (Untitled Bank), adult (OnlyFans), космос (Precious Payload), IoT (Moeco), заказная разработка (RentaTeam), государство (Минцифры).",
+        "Работал в России, Германии, ОАЭ и Узбекистане. Сейчас снова в России.",
+        "Отрасли: банки (Untitled Bank), космос (Precious Payload), IoT (Moeco), заказная разработка (RentaTeam), государство (Минцифры).",
         "Из продуктов: Launch.ctrl, Fabble, OneSpace, Codewards. Через студию — Dodo, Volkswagen, VCV, Timepad.",
       ],
       note: "Даты по местам работы — на главной.",
@@ -87,7 +91,7 @@ export const aboutRu: AboutContent = {
           { href: "mailto:m@mxsm.me", label: "m@mxsm.me" },
           ".",
         ],
-        "Могу поговорить про менторство, разбор архитектуры и расходы на разработку. Отвечаю сам, иногда это занимает больше недели.",
+        "Могу поговорить про роль CTO, менторство, разбор архитектуры и расходы на разработку. Отвечаю сам.",
         [
           { href: github.href, label: "github" },
           " · ",

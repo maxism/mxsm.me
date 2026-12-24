@@ -48,6 +48,21 @@ export function PlateCurrently({ dict }: PlateCurrentlyProps) {
                   </>
                 )}
               </p>
+              {role.press && (
+                <div className="role-press">
+                  <h4>{role.press.heading}</h4>
+                  <ul>
+                    {role.press.items.map((item) => (
+                      <li key={item.href}>
+                        <time>{item.date}</time>
+                        <a href={item.href} rel="noopener noreferrer">
+                          {item.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </div>
             {role.facts && (
               <dl className="role-facts">

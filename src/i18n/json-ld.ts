@@ -49,7 +49,7 @@ export function personJsonLd(locale: Locale) {
       width: OG_SIZE.width,
       height: OG_SIZE.height,
     },
-    jobTitle: ["Chief Technology Officer", "CTPO"],
+    jobTitle: "Chief Technology and Product Officer",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Moscow",
@@ -65,7 +65,6 @@ export function personJsonLd(locale: Locale) {
       {
         "@type": "Organization",
         name: "Untitled Team",
-        url: "https://untitlednow.com/",
       },
     ],
     alumniOf: {
@@ -82,7 +81,7 @@ export function personJsonLd(locale: Locale) {
     ],
     knowsAbout: [
       "Generative AI",
-      "Neural search",
+      "AI agents",
       "LLMs",
       "Banking technology",
       "Payments",
@@ -127,9 +126,10 @@ export function podcastJsonLd() {
   };
 }
 
-export function podcastEpisodeJsonLd(episodes: readonly Episode[]) {
+export function podcastEpisodeJsonLd(episodes: readonly Episode[], locale: Locale) {
   return episodes.slice(0, PODCAST_EPISODE_LIMIT).map((episode) => {
-    const description = stripHtml(episode.description);
+    // the feed is in Russian and unfiltered: it stays off the English page
+    const description = locale === "ru" ? stripHtml(episode.description) : "";
 
     return {
       "@context": "https://schema.org",

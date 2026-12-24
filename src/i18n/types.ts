@@ -7,6 +7,8 @@ type Role = {
   prose: string;
   link?: { href: string; label: string };
   facts?: { key: string; value: string }[];
+  /** public announcements about the product, newest first */
+  press?: { heading: string; items: { date: string; label: string; href: string }[] };
 };
 
 type ArchiveItem = {
