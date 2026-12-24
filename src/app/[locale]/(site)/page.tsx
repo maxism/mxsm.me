@@ -40,7 +40,7 @@ export default async function HomePage({ params }: PageProps) {
   return (
     <>
       <JsonLd
-        data={[personJsonLd(locale), podcastJsonLd(), ...podcastEpisodeJsonLd(podcast.rawEpisodes)]}
+        data={[personJsonLd(locale), podcastJsonLd(), ...podcastEpisodeJsonLd(podcast.rawEpisodes, locale)]}
       />
       <main id="main">
         <HomePlates dict={dict} locale={locale} podcast={podcast} />

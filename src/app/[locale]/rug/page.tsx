@@ -21,7 +21,7 @@ export async function generateMetadata({ params, searchParams }: PageProps) {
     description: dict.rugPage.description,
     canonical,
     languages,
-    ogPage: "home",
+    ogPage: "rug",
     // every seed is its own page; only the bare /rug is worth indexing
     robots: seed ? "noindex,follow" : undefined,
   });

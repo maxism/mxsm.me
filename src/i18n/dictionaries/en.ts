@@ -2,10 +2,10 @@ import type { Dictionary } from "@/i18n/types";
 
 export const en: Dictionary = {
   meta: {
-    title: "Max Ulianov — CTO at MWS AI",
+    title: "Max Ulianov — CTPO, MWS AI Agents Platform",
     description:
-      "Max Ulianov is CTO at MWS AI (formerly MTS AI) and CTPO of its AI Agents Platform, based in Moscow. Before that: a neobank, payments at OnlyFans, satellite SaaS. Co-hosts the Shitbustards podcast.",
-    ogDescription: "CTO at MWS AI and CTPO of its AI Agents Platform. Moscow.",
+      "Max Ulianov, CTPO at MWS AI: a platform for AI agents. Before that, a bank in Tashkent and satellite launches. Also rugs.",
+    ogDescription: "AI agents, before that a bank and satellites. Also rugs.",
     ogLocale: "en_US",
   },
   masthead: {
@@ -30,13 +30,14 @@ export const en: Dictionary = {
   },
   plates: {
     identity: {
-      bio: "CTO at MWS AI and CTPO of its AI Agents Platform. Based in Moscow.",
-      bioEm: "Before that: payments at OnlyFans, satellite SaaS, and a 150-person bank that closed before it opened.",
+      bio: "CTPO at MWS AI, working on AI agents. I live in Moscow.",
+      bioEm: "I think about more than code, teams and processes. There's also a podcast, rugs, and a mask with my inner demons.",
       aboutLink: "about ↗",
     },
     currently: {
       heading: "/ now",
       headingGlitch: "// now",
+      and: "and",
       roles: [
         {
           n: "01",
@@ -44,20 +45,25 @@ export const en: Dictionary = {
           href: "https://mts.ai/",
           facts: [
             { key: "since", value: "December 2025" },
-            { key: "in charge of", value: "Iskra and AI Agents Platform" },
+            { key: "in charge of", value: "AI Agents Platform" },
             { key: "group", value: "MTS Web Services" },
           ],
-          prose: "Formerly MTS AI: Cotype models, speech services, an agents platform. These days I look after Iskra and the MWS AI Agents Platform, both technology and product. Details under NDA.",
+          prose: "An agent is when you write \"find my family theatre tickets for the weekend\", and it finds them and books them for you. We make a platform where companies build their own agents and run them on their own servers. Most of it is under NDA.",
+          press: {
+            lead: "This year we shipped",
+            items: [
+              { label: "AI Force", href: "https://habr.com/ru/companies/mts_ai/articles/1038988/" },
+              { label: "a contact centre product", href: "https://corp.cnews.ru/news/line/2026-11-09_mws_ai_vyvela_na_vneshnij_rynok" },
+            ],
+          },
         },
         {
           n: "02",
           name: "Untitled Team",
-          prose: "The bank closed; the team stayed together and is growing toward the next big project.",
-          link: { href: "https://untitlednow.com/", label: "untitlednow.com ↗" },
+          prose: "When we were building the bank, people wrote in our chats: \"guys, we'd follow you anywhere\". I want to turn these people into a community where they share what they know and find work and fun projects.",
           facts: [
             { key: "since", value: "2025" },
             { key: "role", value: "co-founder" },
-            { key: "people", value: "the Untitled Bank team" },
           ],
         },
       ],
@@ -65,25 +71,19 @@ export const en: Dictionary = {
     archive: {
       heading: "/ before",
       headingGlitch: "// before",
-      teaser: "Fifteen years, seven places, five countries: banking, adult, space, IoT, government.",
+      teaser: "Since 2010, six places, four countries.",
       aboutLink: "more on about ↗",
       items: [
         {
           years: "2023 — 25",
           name: "Untitled Bank",
-          href: "https://untitlednow.com/",
-          line: "Co-CEO and CTO. The team grew to 150. Our own core banking, plus EMV, 3DS and HSM. The licence was pulled before launch. Uzbekistan.",
-        },
-        {
-          years: "2022 — 23",
-          name: "OnlyFans",
-          line: "Head of Engineering. Payments and creator tools. United Kingdom.",
+          line: "Co-CEO and CTO. We started with an idea and no team. Hired more than 100 people, built our own core banking, EMV, 3DS and HSM. Uzbekistan.",
         },
         {
           years: "2021 — 23",
           name: "Precious Payload",
           href: "https://www.linkedin.com/company/preciouspayload",
-          line: "Co-founder and CTO. SaaS for satellite missions. UAE.",
+          line: "Co-founder and CTO. Software for booking satellite launches. UAE.",
         },
         {
           years: "2020 — 21",
@@ -140,7 +140,7 @@ export const en: Dictionary = {
         { key: "session", value: "different each visit" },
       ],
       cta: "open signal ↗",
-      ctaHint: "Fullscreen, with sound. It starts on a click or a mouse move.",
+      ctaHint: "An experiment somewhere between sound and graphics. Fullscreen, with sound.",
       exitLabel: "← mxsm",
     },
     mask: {
@@ -150,7 +150,7 @@ export const en: Dictionary = {
       ],
       heading: "/ mask",
       headingGlitch: "// mask",
-      ctaHint: "Drag to rotate, click to flip: pin art on one side, glass on the other.",
+      ctaHint: "An experiment about inner demons. Drag the mask around, click to flip it.",
       exitLabel: "← mxsm",
     },
     rug: {
@@ -160,18 +160,18 @@ export const en: Dictionary = {
       ],
       heading: "/ rug",
       headingGlitch: "// rug",
-      ctaHint: "A new rug is woven every few seconds: one of six schools, its own seed. Click to open the one on screen, reweave it and print it.",
+      ctaHint: "Just an awesome idea that popped into my head. I want everyone to have their own rug. Click to open the one on screen, reweave it and print it.",
     },
     contact: {
       heading: "/ write",
       headingGlitch: "// write",
-      hint: "Write to me about mentoring, an architecture review, or an audit of engineering costs. I read every email myself, so a reply can take over a week.",
+      hint: "Write to me about architecture, mentoring or engineering costs. I read everything and reply myself.",
       localTime: "{time} in Moscow now",
     },
   },
   rugPage: {
     title: "mxsm / rug",
-    description: "A Soviet rug generator: ASCII on screen, SVG for printing on A4 or A3.",
+    description: "A rug generator: choose one of six schools, type a word, print the rug on A4 or A3.",
     exitLabel: "← mxsm",
     schools: {
       medallion: {

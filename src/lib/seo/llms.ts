@@ -75,6 +75,11 @@ function formatHomeText(dict: Dictionary, locale: Locale): string {
     if (role.facts?.length) {
       lines.push(`  ${role.facts.map((f) => `${f.key}: ${f.value}`).join(" · ")}`);
     }
+    if (role.press) {
+      lines.push(
+        `  ${role.press.lead}: ${role.press.items.map((i) => `${i.label} (${i.href})`).join(", ")}`,
+      );
+    }
     if (role.link) {
       lines.push(`  ${role.link.label}: ${role.link.href}`);
     }
@@ -155,7 +160,7 @@ export function buildLlmsTxt(): string {
     "",
     `> ${enSummary}`,
     "",
-    "Personal site of Max Ulianov (@maxism): CTO at MWS AI (formerly MTS AI) and CTPO of its AI Agents Platform, co-founder of Untitled Team,",
+    "Personal site of Max Ulianov (@maxism): product and engineering lead of the MWS AI Agents Platform, co-founder of Untitled Team,",
     "co-host of SHITBUSTARDS podcast, author of mxsm/signal. Moscow.",
     "",
     "## Primary sources",

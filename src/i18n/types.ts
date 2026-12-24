@@ -7,6 +7,8 @@ type Role = {
   prose: string;
   link?: { href: string; label: string };
   facts?: { key: string; value: string }[];
+  /** public announcements about the product, as links in one sentence */
+  press?: { lead: string; items: { label: string; href: string }[] };
 };
 
 type ArchiveItem = {
@@ -52,6 +54,8 @@ export type Dictionary = {
     currently: {
       heading: string;
       headingGlitch: string;
+      /** joins the last two links of `press` */
+      and: string;
       roles: Role[];
     };
     archive: {

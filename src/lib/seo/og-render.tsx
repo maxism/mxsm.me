@@ -5,7 +5,7 @@ import { getDictionary } from "@/i18n/get-dictionary";
 import { DEFAULT_SEED, generateRug, rugSvg, type School } from "@/lib/rug";
 import { OG, OG_SIZE } from "@/lib/seo/og-theme";
 
-export const OG_PAGES = ["home", "about", "signal", "mask"] as const;
+export const OG_PAGES = ["home", "about", "signal", "mask", "rug"] as const;
 export type OgPage = (typeof OG_PAGES)[number];
 
 export function isOgPage(value: string): value is OgPage {
@@ -67,6 +67,12 @@ function copyFor(page: OgPage, locale: Locale): OgCopy {
         lead: dict.maskPage.description,
         kicker: dict.plates.mask.meta.find((row) => row.key === "STACK")?.value ?? "",
       };
+    case "rug":
+      return {
+        title: "/ rug",
+        lead: dict.rugPage.description,
+        kicker: "girih · untitled",
+      };
   }
 }
 
@@ -78,6 +84,7 @@ const PAGE_RUG: Record<OgPage, { school: School; seed: string }> = {
   about: { school: "caucasus", seed: DEFAULT_SEED },
   signal: { school: "kursk", seed: DEFAULT_SEED },
   mask: { school: "turkmen", seed: DEFAULT_SEED },
+  rug: { school: "girih", seed: "untitled" },
 };
 
 function rugDataUri(page: OgPage): { src: string; ratio: number } {

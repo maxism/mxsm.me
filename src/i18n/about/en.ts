@@ -5,15 +5,15 @@ const [github, linkedin, telegram] = contacts;
 
 export const aboutEn: AboutContent = {
   meta: {
-    title: "Max Ulianov — about · CTO @ MWS AI",
+    title: "Max Ulianov — about · CTPO, MWS AI Agents Platform",
     description:
-      "Max Ulianov, CTO at MWS AI and CTPO of its AI Agents Platform. Moscow. What he does now, where he worked, and how to reach him.",
-    ogDescription: "Who I am, what I do, and where I worked.",
+      "Max Ulianov, CTPO at MWS AI. What he does now, where he worked, and how to reach him.",
+    ogDescription: "Who I am, what I do, where I worked. No LinkedIn-speak.",
   },
   plate: {
     rows: [
       { key: "DOC", value: "ABOUT · MAX ULIANOV" },
-      { key: "ISSUED", value: "may 2026" },
+      { key: "ISSUED", value: "dec 2026" },
     ],
     heading: "/\u2009about",
     headingGlitch: "// about",
@@ -25,7 +25,7 @@ export const aboutEn: AboutContent = {
       heading: "/ who",
       paragraphs: [
         "Max Ulianov, @maxism.",
-        "I'm an engineer. For fifteen years I've worked on software, product, and teams.",
+        "Engineer and mathematician. In software since 2010.",
         [
           { href: "mailto:m@mxsm.me", label: "m@mxsm.me" },
           " is the best address.",
@@ -37,15 +37,19 @@ export const aboutEn: AboutContent = {
       id: "now",
       heading: "/ now",
       paragraphs: [
-        "At MWS AI (formerly MTS AI, part of the MTS group) since December 2025. These days I look after Iskra and the MWS AI Agents Platform: technology and product. Details are under NDA.",
-        "Co-founder of Untitled Team since 2025, with Mike Zharchev and Artem Kharchenko. This is the Untitled Bank team. We stayed together after the bank closed.",
+        "CTPO at MWS AI (formerly MTS AI, part of the MTS group). We make a platform for AI agents, and most of it is under NDA.",
+        "Co-founder of Untitled Team since 2025, with Mike Zharchev and Artem Kharchenko. These are the people from Untitled Bank. We didn't take everyone, and everyone we took left a mark. I want to build a professional community out of them.",
         [
           "Shitbustards podcast, since March 2024: uncivilised and conversational, about life, tech, music and everything else. Co-host Mike Zharchev. ",
           { href: SHITBUSTARDS_ORIGIN, label: "shitbustards.ru" },
           ".",
         ],
-        "mxsm/signal is a browser experiment: sound and text in WebGL. It opens from the home page.",
-        "mxsm/mask is a mask in the browser. Pin art on one side, glass on the other.",
+        "mxsm/signal is an experiment somewhere between sound and graphics. It opens from the home page.",
+        "mxsm/mask is an experiment about inner demons. Pin art on one side, glass on the other.",
+        [
+          { href: "/en/rug", label: "mxsm/rug" },
+          " weaves a rug from a word you type. You can print it.",
+        ],
       ],
     },
     {
@@ -53,9 +57,6 @@ export const aboutEn: AboutContent = {
       heading: "/ work",
       paragraphs: [
         "Most of the time I hire people, keep the team together, and follow work through to production.",
-        "People: career levels, reviews, conversations with leads, who covers for whom.",
-        "Process: pace of work, budgets, incidents, DORA metrics.",
-        "Systems: distributed systems, data, mobile, cloud.",
         "Stack depends on the job: Go, Java, Kotlin, Python, TypeScript, React, Vue, Docker, Kubernetes, Postgres, Redis, Kafka.",
       ],
     },
@@ -63,8 +64,8 @@ export const aboutEn: AboutContent = {
       id: "path",
       heading: "/ path",
       paragraphs: [
-        "I've worked in Russia, Germany, the UAE, the UK, and Uzbekistan. I'm in Russia again.",
-        "Industries: banking (Untitled Bank), adult (OnlyFans), space (Precious Payload), IoT (Moeco), a client studio (RentaTeam), government (the Ministry of Digital).",
+        "I've worked in Russia, Germany, the UAE, and Uzbekistan. I'm in Russia again.",
+        "Industries: banking (Untitled Bank), space (Precious Payload), IoT (Moeco), a client studio (RentaTeam), government (the Ministry of Digital).",
         "Products: Launch.ctrl, Fabble, OneSpace, Codewards. Through the studio: Dodo, Volkswagen, VCV, Timepad.",
       ],
       note: "Dates for each job are on the home page.",
@@ -87,7 +88,7 @@ export const aboutEn: AboutContent = {
           { href: "mailto:m@mxsm.me", label: "m@mxsm.me" },
           ".",
         ],
-        "Worth writing about: mentoring, an architecture review, or engineering costs. I reply myself, and it can take more than a week.",
+        "Architecture, mentoring, engineering costs. I read everything and reply myself.",
         [
           { href: github.href, label: "github" },
           " · ",
