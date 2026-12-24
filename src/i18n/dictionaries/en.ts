@@ -30,7 +30,7 @@ export const en: Dictionary = {
   },
   plates: {
     identity: {
-      bio: "CTPO of the MWS AI Agents Platform: I run both product and engineering. Based in Moscow.",
+      bio: "CTPO at MWS AI. I work on a platform for AI agents. Based in Moscow.",
       bioEm: "Before that: software for booking satellite launches, sensors for cargo, and a bank that closed before it opened.",
       aboutLink: "about ↗",
     },
@@ -47,18 +47,18 @@ export const en: Dictionary = {
             { key: "in charge of", value: "AI Agents Platform" },
             { key: "group", value: "MTS Web Services" },
           ],
-          prose: "A platform for companies that run AI agents inside their own infrastructure. The product is the technology here, so I make the decisions on both. Details under NDA.",
+          prose: "A platform for building AI agents and running them on the company's own servers. I am responsible for product and engineering. Details under NDA.",
           press: {
             heading: "in the news",
             items: [
               {
                 date: "dec 2026",
-                label: "Top score in three categories of the Gromov Circles study, one of them shared",
+                label: "First in three categories of the Gromov Circles comparison, one shared with VK",
                 href: "https://mts.ai/product/ai-agents-platform/",
               },
               {
                 date: "nov 2026",
-                label: "The contact centre product opens to outside customers",
+                label: "The contact centre product goes on sale to outside customers",
                 href: "https://corp.cnews.ru/news/line/2026-11-09_mws_ai_vyvela_na_vneshnij_rynok",
               },
               {
@@ -68,7 +68,7 @@ export const en: Dictionary = {
               },
               {
                 date: "may 2026",
-                label: "AI Force: agents that build agents",
+                label: "AI Force: drafts an agent from a text description",
                 href: "https://habr.com/ru/companies/mts_ai/articles/1038988/",
               },
             ],
@@ -182,13 +182,13 @@ export const en: Dictionary = {
     contact: {
       heading: "/ write",
       headingGlitch: "// write",
-      hint: "Write to me about a CTO role, an architecture review, or what your engineering costs. I read every email myself.",
+      hint: "Write to me about a CTO role, an architecture review, or engineering costs. I read every email myself.",
       localTime: "{time} in Moscow now",
     },
   },
   rugPage: {
     title: "mxsm / rug",
-    description: "A rug generator: six weaving schools, any word as a seed. The same word always weaves the same rug.",
+    description: "A rug generator: choose one of six schools, type a word, print the rug on A4 or A3.",
     exitLabel: "← mxsm",
     schools: {
       medallion: {
