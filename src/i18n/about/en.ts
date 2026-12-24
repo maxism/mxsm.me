@@ -38,7 +38,7 @@ export const aboutEn: AboutContent = {
       heading: "/ now",
       paragraphs: [
         "At MWS AI (formerly MTS AI, part of the MTS group) since December 2025. I came to run an AI search product. We took it to a prototype, did not find product-market fit, and closed it. Now I'm CTPO of the MWS AI Agents Platform: technology and product. Details are under NDA.",
-        "Co-founder of Untitled Team since 2025, with Mike Zharchev and Artem Kharchenko. It grew out of Untitled Bank.",
+        "Co-founder of Untitled Team since 2025, with Mike Zharchev and Artem Kharchenko. These are the people from Untitled Bank.",
         [
           "Shitbustards podcast, since March 2024: uncivilised and conversational, about life, tech, music and everything else. Co-host Mike Zharchev. ",
           { href: SHITBUSTARDS_ORIGIN, label: "shitbustards.ru" },
@@ -48,7 +48,7 @@ export const aboutEn: AboutContent = {
         "mxsm/mask is a mask in the browser. Pin art on one side, glass on the other.",
         [
           { href: "/en/rug", label: "mxsm/rug" },
-          " weaves a rug from any word. The same word always weaves the same rug.",
+          " weaves a rug from a word you type. You can print it.",
         ],
       ],
     },
