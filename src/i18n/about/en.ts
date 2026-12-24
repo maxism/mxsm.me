@@ -25,7 +25,7 @@ export const aboutEn: AboutContent = {
       heading: "/ who",
       paragraphs: [
         "Max Ulianov, @maxism.",
-        "I'm in IT: engineer and mathematician. In software since 2010.",
+        "Engineer and mathematician. In software since 2010.",
         [
           { href: "mailto:m@mxsm.me", label: "m@mxsm.me" },
           " is the best address.",
@@ -37,7 +37,7 @@ export const aboutEn: AboutContent = {
       id: "now",
       heading: "/ now",
       paragraphs: [
-        "At MWS AI (formerly MTS AI, part of the MTS group) since December 2025. I came to make an AI search product. We built a prototype, didn't find product-market fit and closed it. Now I'm CTPO of a platform for AI agents. Most of it is under NDA.",
+        "CTPO at MWS AI (formerly MTS AI, part of the MTS group). We make a platform for AI agents, and most of it is under NDA.",
         "Co-founder of Untitled Team since 2025, with Mike Zharchev and Artem Kharchenko. These are the people from Untitled Bank. We didn't take everyone, and everyone we took left a mark. I want to build a professional community out of them.",
         [
           "Shitbustards podcast, since March 2024: uncivilised and conversational, about life, tech, music and everything else. Co-host Mike Zharchev. ",
@@ -88,7 +88,7 @@ export const aboutEn: AboutContent = {
           { href: "mailto:m@mxsm.me", label: "m@mxsm.me" },
           ".",
         ],
-        "A CTO role, mentoring, architecture, engineering costs. I read everything and reply myself.",
+        "Architecture, mentoring, engineering costs. I read everything and reply myself.",
         [
           { href: github.href, label: "github" },
           " · ",

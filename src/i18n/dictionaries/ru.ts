@@ -30,7 +30,7 @@ export const ru: Dictionary = {
   },
   plates: {
     identity: {
-      bio: "Айтишник. CTPO в MWS AI, занимаюсь агентами. Живу в Москве.",
+      bio: "CTPO в MWS AI, занимаюсь агентами. Живу в Москве.",
       bioEm: "Думаю не только про код, команды и процессы. Ещё подкаст, ковры и маска с внутренними демонами.",
       aboutLink: "about ↗",
     },
@@ -53,7 +53,6 @@ export const ru: Dictionary = {
             lead: "В этом году выкатили",
             items: [
               { label: "ИИ-команду", href: "https://habr.com/ru/companies/mts_ai/articles/1038988/" },
-              { label: "версию 4.0", href: "https://bytemag.ru/novye-vozmozhnosti-platformy-ii-agentov-mws-ai-50941/" },
               { label: "контакт-центр", href: "https://corp.cnews.ru/news/line/2026-11-09_mws_ai_vyvela_na_vneshnij_rynok" },
             ],
           },
@@ -84,7 +83,7 @@ export const ru: Dictionary = {
           years: "2021 — 23",
           name: "Precious Payload",
           href: "https://www.linkedin.com/company/preciouspayload",
-          line: "Сооснователь и CTO. Помогал с самого основания, официально пришёл после первых инвестиций. Там бронируют запуски спутников. ОАЭ.",
+          line: "Сооснователь и CTO. Там бронируют запуски спутников. ОАЭ.",
         },
         {
           years: "2020 — 21",
@@ -166,7 +165,7 @@ export const ru: Dictionary = {
     contact: {
       heading: "/ написать",
       headingGlitch: "// написать",
-      hint: "Велкам: роль CTO (удалённо или гибрид, без переезда), архитектура, расходы на разработку. Читаю всё и отвечаю сам.",
+      hint: "Велкам: архитектура, менторство, расходы на разработку. Читаю всё и отвечаю сам.",
       localTime: "в Москве сейчас {time}",
     },
   },

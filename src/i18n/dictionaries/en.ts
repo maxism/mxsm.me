@@ -30,7 +30,7 @@ export const en: Dictionary = {
   },
   plates: {
     identity: {
-      bio: "I'm in IT. CTPO at MWS AI, working on AI agents. I live in Moscow.",
+      bio: "CTPO at MWS AI, working on AI agents. I live in Moscow.",
       bioEm: "I think about more than code, teams and processes. There's also a podcast, rugs, and a mask with my inner demons.",
       aboutLink: "about ↗",
     },
@@ -53,7 +53,6 @@ export const en: Dictionary = {
             lead: "This year we shipped",
             items: [
               { label: "AI Force", href: "https://habr.com/ru/companies/mts_ai/articles/1038988/" },
-              { label: "version 4.0", href: "https://bytemag.ru/novye-vozmozhnosti-platformy-ii-agentov-mws-ai-50941/" },
               { label: "a contact centre product", href: "https://corp.cnews.ru/news/line/2026-11-09_mws_ai_vyvela_na_vneshnij_rynok" },
             ],
           },
@@ -84,7 +83,7 @@ export const en: Dictionary = {
           years: "2021 — 23",
           name: "Precious Payload",
           href: "https://www.linkedin.com/company/preciouspayload",
-          line: "Co-founder and CTO. I helped from the very start and joined officially after the first investment. Software for booking satellite launches. UAE.",
+          line: "Co-founder and CTO. Software for booking satellite launches. UAE.",
         },
         {
           years: "2020 — 21",
@@ -166,7 +165,7 @@ export const en: Dictionary = {
     contact: {
       heading: "/ write",
       headingGlitch: "// write",
-      hint: "Write to me: a CTO role (remote or hybrid, no relocation), architecture, engineering costs. I read everything and reply myself.",
+      hint: "Write to me about architecture, mentoring or engineering costs. I read everything and reply myself.",
       localTime: "{time} in Moscow now",
     },
   },
