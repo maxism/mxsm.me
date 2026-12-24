@@ -77,7 +77,7 @@ export const en: Dictionary = {
         {
           years: "2023 — 25",
           name: "Untitled Bank",
-          line: "Co-CEO and CTO. We started with an idea and no team. Hired more than 100 people, built our own core banking, EMV, 3DS and HSM. The licence we were building on was revoked before launch. Uzbekistan.",
+          line: "Co-CEO and CTO. We started with an idea and no team. Hired more than 100 people, built our own core banking, EMV, 3DS and HSM. Uzbekistan.",
         },
         {
           years: "2021 — 23",
